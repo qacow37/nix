@@ -1,5 +1,6 @@
 {
 	imports = [
+        ./configFile
 		./portal.nix
 		./userDirs.nix
 	];
