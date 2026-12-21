@@ -1,6 +1,7 @@
 {
 	description = "NixOS Flake for my System";
 	inputs = {
+        # nixpkgs.url = "github:nixos/nixpkgs";
         nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 		home-manager = {
 			url = "github:nix-community/home-manager";
@@ -23,10 +24,10 @@
 		nixcord = {
 			url = "github:FlameFlag/nixcord";
 			inputs.nixpkgs.follows = "nixpkgs";
-			inputs.nixpkgs-nixcord.follows = "nixpkgs";
 		};
 		nixvim = {
-			url = "github:nix-community/nixvim";
+            # url = "github:nix-community/nixvim";
+            url = "github:qacow37/nixvim";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
 		niri = {
@@ -34,9 +35,17 @@
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
 		prismnix = {
-			url = "path:/home/qow/projects/prismnix/";
+            url = "github:qacow37/prismnix";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
+        spicetify = {
+            url = "github:Gerg-L/spicetify-nix";
+            inputs.nixpkgs.follows = "nixpkgs";
+        };
+        nix-index-database = {
+            url = "github:nix-community/nix-index-database";
+            inputs.nixpkgs.follows = "nixpkgs";
+        };
 	};
 
 	outputs = {nixpkgs, home-manager, ...}@inputs:
@@ -70,6 +79,7 @@
 					system = "x86_64-linux";
 					overlays = [
 						inputs.prismnix.overlays.default
+                        inputs.niri.overlays.niri
 					];
 					config.allowUnfree = true;
 				};
@@ -80,6 +90,8 @@
 					inputs.nixcord.homeModules.nixcord
 					inputs.niri.homeModules.niri
 					inputs.prismnix.homeModules.prismnix
+                    inputs.spicetify.homeManagerModules.spicetify
+                    inputs.nix-index-database.homeModules.default
 					./home/qow
 				];
 				extraSpecialArgs = defaultSpecialArgs;
