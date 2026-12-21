@@ -1,8 +1,10 @@
 {
-	imports = [./legcord.nix];
+	imports = [
+        ./config.nix
+        ./equibop.nix
+    ];
 
 	programs.nixcord = {
 		enable = true;
-		discord.enable = false;
 	};
 }
