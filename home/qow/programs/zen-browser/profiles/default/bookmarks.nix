@@ -21,7 +21,6 @@
 					{
 						name = "satisfactory-rank";
 						url = "https://www.reddit.com/r/SatisfactoryGame/s/GQnAoA110W";
-						# "https://reddit.com/r/SatisfactoryGame/comments/1ff515j/alternate_recipe_ranking_10_optimizing_for"
 					}
 				];
 			}
@@ -50,13 +49,18 @@
 						url = "https://mail.proton.me";
 					}
 					{
-						name = "atomicmail";
-						url = "https://atomicmail.io";
-					}
-					{
 						name = "github";
 						url = "https://github.com";
 					}
+
+                    {
+                        name = "spotify";
+                        url = "https://spotify.com";
+                    }
+                    {
+                        name = "soundcloud";
+                        url = "https://soundcloud.com";
+                    }
 				];
 			}
 			{
@@ -75,6 +79,10 @@
 						name = "chosic";
 						url = "https://chosic.com";
 					}
+                    {
+                        name = "songfinder";
+                        url = "https://songfinder.gg";
+                    }
 				];
 			}
 			{

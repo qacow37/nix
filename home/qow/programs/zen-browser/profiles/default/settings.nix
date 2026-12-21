@@ -7,6 +7,7 @@
 		"zen.view.sidebar-expanded" = true;
 		"zen.view.sidebar-expanded.max-width" = 200;
 		"zen.view.window.scheme" = 0;
+        "zen.tabs.vertical.right-side" = false;
         "zen.theme.content-element-separation" = 0;
         "layout.css.devPixelsPerPx" = 1.5;
 

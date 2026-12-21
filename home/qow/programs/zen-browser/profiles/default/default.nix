@@ -6,5 +6,4 @@
 		./bookmarks.nix
 		./mods.nix
 	];
-	# keyboardShortcutsVersion = 19;
 }
