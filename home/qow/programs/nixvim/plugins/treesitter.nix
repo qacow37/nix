@@ -12,7 +12,7 @@
 			nix
 			json
 			toml
-            cpp
+            wgsl
 		];
 	};
 }

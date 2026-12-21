@@ -55,6 +55,28 @@
 			action = "<C-o>l";
 		}
 
+        # Command Mode Navigation
+        {
+            mode = "c";
+            key = "<M-h>";
+            action = "<Left>";
+        }
+        {
+            mode = "c";
+            key = "<M-l>";
+            action = "<Right>";
+        }
+        {
+            mode = "c";
+            key = "<M-k>";
+            action = "<Up>";
+        }
+        {
+            mode = "c";
+            key = "<M-j>";
+            action = "<Down>";
+        }
+
 		# Telescope
 		{
 			mode = "n";

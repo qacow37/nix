@@ -7,11 +7,12 @@
 		./opts.nix
 		./plugins
 	];
-	
+
 	programs.nixvim = {
 		enable = true;
 		nixpkgs.source = inputs.nixpkgs;
-		
+        defaultEditor = true;
+
 		waylandSupport = true;
 		withPerl = false;
 		withRuby = false;
