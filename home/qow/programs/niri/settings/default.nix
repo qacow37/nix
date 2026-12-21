@@ -8,13 +8,23 @@
 		./xwayland-satellite.nix
 	];
 	programs.niri.settings = {
-		prefer-no-csd = true;
+        prefer-no-csd = true;
 
-		input.keyboard = {
-			repeat-delay = 150;
-			repeat-rate = 50;
-		};
-		gestures.hot-corners.enable = false;
+        input = {
+            keyboard = {
+                repeat-delay = 150;
+                repeat-rate = 50;
+            };
+            power-key-handling = {
+                enable = false;
+            };
+        };
+		gestures.hot-corners = {
+            bottom-left = false;
+            bottom-right = false;
+            top-left = false;
+            top-right = false;
+        };
 		hotkey-overlay.skip-at-startup = true;
 		recent-windows.enable = false;
 
@@ -48,6 +58,19 @@
 				};
 				clip-to-geometry = true;
 			}
+            # {
+            #     matches = [{app-id = "Lilith.x86_64";}];
+            #     draw-border-with-background = false;
+            #     background-effect = {
+            #         xray = false;
+            #         blur = false;
+            #     };
+            #     focus-ring.enable = false;
+            #     shadow.enable = false;
+            #     geometry-corner-radius = 0.0;
+            #     open-maximized-to-edges = true;
+            #     open-floating = true;
+            # }
 		];
 
 		screenshot-path = "${config.xdg.userDirs.pictures}/screenshots/%m-%d:%H-%M-%S.png";

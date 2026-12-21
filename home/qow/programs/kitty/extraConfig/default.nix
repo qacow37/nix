@@ -12,5 +12,7 @@
 		background_opacity 0.2
 		background_blur    1
 		background         #000000
+
+        confirm_os_window_close 0
 	'';
 }

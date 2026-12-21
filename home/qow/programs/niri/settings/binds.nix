@@ -4,16 +4,26 @@
 	let
 		cmd = {
 			jq        = "${lib.getExe pkgs.jq}";
-			niri      = "${config.programs.niri.package}/bin/niri";
-			playerctl = "${config.services.playerctld.package}/bin/playerctl";
+			niri      = "${lib.getExe config.programs.niri.package}";
+			playerctl = "${lib.getExe config.services.playerctld.package}";
+            kitty     = "${lib.getExe config.programs.kitty.package}";
+            nvim      = "${lib.getExe config.programs.nixvim.build.package}";
 			wpctl     = "${pkgs.wireplumber}/bin/wpctl";
 		};
+        kitty-draft-session = pkgs.writeTextFile {
+            name = "kitty-draft-session";
+            text = "launch ${cmd.nvim}";
+        };
 	in
 	{
 		"Mod+T" = {
-			action.spawn = "kitty";
+			action.spawn = "${cmd.kitty}";
 			repeat = false;
 		};
+        "Mod+D" = {
+            action.spawn-sh = "${cmd.kitty} --session='${kitty-draft-session}'";
+            repeat = false;
+        };
 
 		"Mod+H"     .action.focus-column-left             = [];
 		"Mod+L"     .action.focus-column-right            = [];

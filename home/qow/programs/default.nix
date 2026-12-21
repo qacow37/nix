@@ -2,15 +2,19 @@
 	imports = [
 		./fastfetch
 		./fish
+        ./gh
 		./git
 		./kitty
 		./mangohud
-		./myrmpc
 		./niri
+        ./nix-index
+        ./nix-index-database
 		./nixcord
 		./nixvim
 		./prismnix
 		./quickshell
+		./rmpc
+        ./spicetify
 		./starship
 		./yazi
 		./zen-browser

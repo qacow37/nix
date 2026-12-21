@@ -17,18 +17,19 @@
 			color.output = "#eff1f5";
 		};
 
-		logo = {
-			type = "kitty";
-			source = root + /assets/fastfetch/logo.png;
-			preserveAspectRatio = true;
-
-			height = 6;
-			padding = {
-				top   = 1;
-				left  = 1;
-				right = 4;
-			};
-		};
+        logo = null;
+		# logo = {
+		# 	type = "kitty";
+        #   source = root + /assets/fastfetch/logo.png;
+		# 	preserveAspectRatio = true;
+		#
+		# 	height = 6;
+		# 	padding = {
+		# 		top   = 1;
+		# 		left  = 1;
+		# 		right = 4;
+		# 	};
+		# };
 
 		modules = [
 			{
