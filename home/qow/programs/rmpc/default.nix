@@ -1,9 +1,9 @@
 {
 	imports = [
-		# ./themes
+		./themes
 		./config.nix
 	];
-	programs.myrmpc = {
+	programs.rmpc = {
 		enable = true;
 	};
 }
