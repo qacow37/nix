@@ -58,6 +58,16 @@
 				};
 				clip-to-geometry = true;
 			}
+
+            # Lilith (NoNAND) Desktop Companion is still
+            # buggy on niri with `xwayland-satellite` even
+            # with the recent linux patches.
+            # Specificly input passing through the large
+            # window doesn't work. Seems the app is forgetting
+            # to set x11 window shapes for pass through to work.
+            #
+            # Waiting for upstream patches on steam.
+            #
             # {
             #     matches = [{app-id = "Lilith.x86_64";}];
             #     draw-border-with-background = false;
